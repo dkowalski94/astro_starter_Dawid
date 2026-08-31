@@ -7,12 +7,11 @@ export function createClient(requestHeaders: Headers, cookies: AstroCookies) {
     return null;
   }
 
-  // eslint-disable-next-line no-console
   console.log("SUPABASE_URL debug", {
     type: typeof SUPABASE_URL,
-    length: SUPABASE_URL.length,
-    startsWithHttp: SUPABASE_URL.startsWith("http"),
-    startsWithHttps: SUPABASE_URL.startsWith("https://"),
+    length: SUPABASE_URL?.length,
+    startsWithHttp: SUPABASE_URL?.startsWith("http"),
+    startsWithHttps: SUPABASE_URL?.startsWith("https://"),
   });
 
   return createServerClient(SUPABASE_URL, SUPABASE_KEY, {
